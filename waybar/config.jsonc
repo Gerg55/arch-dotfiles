@@ -18,7 +18,7 @@
     "modules-right": [
         "custom/newworkspace",
         "pulseaudio",
-				// "mpris",
+		// "mpris",
         "network",
         "group/hardware",
         "cpu",

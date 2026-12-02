@@ -4,11 +4,11 @@
         "on-click": "rofi -show drun",
         "tooltip": false
     },
-		"hyprland/window": {
-			"separate-outputs": true,
-			"tooltip": false
-		},
 
+	"hyprland/window": {
+		"separate-outputs": true,
+		"tooltip": false
+	},
 
     "hyprland/workspaces": {
         "on-click": "activate",
@@ -21,11 +21,12 @@
         },
 		"tooltip": false
     },
-		"custom/newworkspace": {
-			"format": "",
-			"on-click": "hyprctl dispatch 'hl.dsp.focus({workspace = \"emptynm\"})'",
-      "tooltip": false,
-		},
+
+	"custom/newworkspace": {
+		"format": "",
+		"on-click": "hyprctl dispatch 'hl.dsp.focus({workspace = \"emptynm\"})'",
+        "tooltip": false,
+	},
 
     "tray": {
         "icon-size":21,
@@ -62,8 +63,8 @@
     "pulseaudio": {
         "format": " {volume}",
         "format-muted": "󰝟 muted",
-				"on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
-				"on-click-right": "pavucontrol"
+		"on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+		"on-click-right": "pavucontrol"
     },
     
     "custom/power": {

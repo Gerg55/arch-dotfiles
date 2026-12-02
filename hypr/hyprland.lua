@@ -1,15 +1,15 @@
 -- programs
-terminal = "kitty"
+terminal = "foot"
 fileManager = "pcmanfm"
 menu = "rofi --show drun"
 
 
 -- auto start
 hl.on("hyprland.start", function ()
-	hl.exec_cmd("systemctl --user start hyprpolkitagent")
   hl.exec_cmd("mako")
   hl.exec_cmd("~/.config/waybar/launch.sh")
   hl.exec_cmd("hyprpaper")
+  hl.exec_cmd("playerctld daemon")
 end)
 
 

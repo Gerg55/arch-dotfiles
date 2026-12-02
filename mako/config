@@ -1,8 +1,7 @@
 on-button-left=invoke-default-action
 on-button-right=dismiss
 
-border-color=#359bb8FF
-border-radius=8
-background-color=#141414CC
+border-color=#5591bdFF
+background-color=#1d2024FF
 
 default-timeout=5000

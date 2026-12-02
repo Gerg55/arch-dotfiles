@@ -40,3 +40,14 @@ hl.window_rule({
 
 	no_focus = true
 })
+
+-- automatically floats my own glfw windows
+hl.window_rule({
+	name = "george-wayland-glfw-app-floating",
+	match = {
+		class = "^george-wayland-glfw-app$",
+	},
+	float = true,
+})
+
+
