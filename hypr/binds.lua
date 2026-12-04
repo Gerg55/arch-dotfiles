@@ -4,15 +4,16 @@ local mainMod = "SUPER"
 
 -- window stuff
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("rofi -show drun -modi drun -show-icons -theme-str 'entry{placeholder: \"Search Apps\";}'"))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(hypr_terminal))
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exit())
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(hypr_file_manager))
 hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + G", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + Q", hl.dsp.window.fullscreen({mode = "fullscreen", action = "toggle"}))
 
+hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(hypr_notepad))
 
 -- reload waybar
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("~/.config/waybar/launch.sh"))

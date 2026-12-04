@@ -18,9 +18,10 @@
     "modules-right": [
         "custom/newworkspace",
         "pulseaudio",
+        // "wireplumber", // for laptop
 		// "mpris",
         "network",
-        "group/hardware",
+        // "battery",
         "cpu",
         "memory",
         "tray",

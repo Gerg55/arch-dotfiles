@@ -1,8 +1,8 @@
 -- programs
-terminal = "foot"
-fileManager = "pcmanfm"
-menu = "rofi --show drun"
-
+hypr_terminal = "foot"
+hypr_file_manager = "pcmanfm"
+hypr_menu = "rofi --show drun"
+hypr_notepad = "mousepad"
 
 -- auto start
 hl.on("hyprland.start", function ()
