@@ -1,0 +1,15 @@
+map D delete
+
+set icons true
+
+cmd open ${{
+	case $(file --mime-type -Lb "$f") in
+		text/*)
+			vim "$f"
+			;;
+		*)
+
+			xdg-open "$f"
+			;;
+	esac
+}}

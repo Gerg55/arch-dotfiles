@@ -1,91 +1,98 @@
 * {
-    font: "Adwaita Mono 13";
-
-    g-margin: 0;
-    g-spacing: 5px;
-    g-padding: 5px;
-    accent-color: #5591bdFF;
-    text-color: #FFFFFFFF;
-    wbg-color: #1d2024FF;
-    w-padding: 5px;
+  font: "Adwaita Mono 13";
+  background: #1d2024;
+  foreground: #FFFFFF;
+  accent:     #5591bd;
 }
 
 configuration {
-    modi: "drun";
-    show-icons: true;
-    display-drun: "";
+  modi: "drun";
+  show-icons: true;
+  display-drun: "Launch:";
+  drun-display-format: "{name}";
+}
+
+window {
+  width: 350px;
+  background-color: @background;
+	padding: 0px;
+  border: 1px solid;
+  border-color: @accent;
+  border-radius: 0px;
+}
+
+mainbox {
+  orientation: vertical;
+  padding: 5px;
+  margin: 0px;
+  spacing: 2px;
+  children: [ inputbar, listview];
+}
+
+inputbar {
+  margin: 0px;
+  orientation: horizontal;
+	spacing: 5px;
+	padding: 0px;
+  children: [prompt, entry]; 
+  background-color: @background;
+}
+
+prompt {
+  expand: false;
+  margin: 0px;
+  padding: 1px 5px;
+  border: 0px;
+  border-radius: 0px;
+  background-color: @accent;
+  text-color: @foreground;
+  vertical-align: 0.5;
+}
+
+entry {
+  expand: true;
+  margin: 0px;
+  padding: 2px 5px;
+  placeholder: "";
+  vertical-align: 0.5;
+  cursor: text;
 }
 
 listview {
     columns: 1;
-    lines: 7;
+    lines: 9;
     fixed-height: true;
     fixed-columns: true;
-    cycle: false;
     scrollbar: false;
-    border: 0px solid;
-}
-
-window {
-    width: 450px;
-    background-color: @wbg-color;
-    border: 1px solid;
-    border-color: @accent-color;
-    padding: @w-padding;
-}
-
-prompt {
-    padding: 6px 8px;
-    text-color: @text-color;
-}
-
-inputbar {
-    children: ["prompt", "entry"];
-    spacing: @g-spacing;
-    border: 1px solid;
-    border-color: @accent-color;
-    background-color: #1a1a1aFF;
-}
-
-entry {
-    padding: 6px 8px;
-    placeholder: "Search Apps";
-    text-color: @text-color;
-    placeholder-color: @text-color;
-}
-
-mainbox {
-    spacing: @g-spacing;
-    margin: @g-margin;
-    padding: @g-padding;
-    children: ["inputbar", "listview", "message"];
+    cycle: false;
+    border: 0px;
+    background-color: @background;
+    margin: 0px;
 }
 
 element {
-    spacing: @g-spacing;
-    margin: @g-margin;
-    padding: @g-padding;
-    border: 0px solid;
-    background-color: transparent;
-    text-color: @text-color;
+  padding: 2px 5px;
+  margin: 0px;
+  vertical-align: 0.5;
+  spacing: 10px;
+  background-color: @background;
+  text-color: @foreground;
 }
 
 element normal.normal {
-    background-color: none;
-    text-color: @text-color;
+  background-color: @background;
+  text-color: @foreground;
 }
 
 element alternate.normal {
-    background-color: none;
-    text-color: @text-color;
+  background-color: @background;
+  text-color: @foreground;
 }
 
 element selected.normal {
-    background-color: @accent-color;
-    text-color: @text-color;
+  background-color: @accent;
+  text-color: @foreground;
 }
 
-message {
-    background-color: #e56b73FF;
-    border: 0px solid;
-}
+
+

@@ -87,7 +87,7 @@
     
     "custom/power": {
       "format" : "⏻",
-      // "on-click": // add power functionality
+      "on-click": "$HOME/.config/waybar/scripts/powermenu.sh",
       "tooltip": false
     }
 }
