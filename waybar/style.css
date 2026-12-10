@@ -12,7 +12,7 @@ window#waybar {
     font-size: 14px;
     background-color: @background;
     color: @text;
-    padding: 0 6px;
+    padding: 0 8px;
     border-bottom: 1px solid #808080
 }
 
@@ -25,39 +25,37 @@ tooltip {
 
 tooltip label {
     color: @text-bright;
-    padding: 4px 6px;
+    padding: 4px 8px;
 }
 
 /* Left modules */
-#custom-appmenu {
-    font-size: 17px;
-    padding: 2px 13px 2px 8px;
-    margin: 4px 3px 4px 6px;
-    color: @text-bright;
+#custom-appmenu,
+#window {
+    padding: 4px 2px;
+    margin: 2px 8px;
     background: none;
 }
 
-#custom-appmenu:hover {
-  background: none;
+#custom-appmenu {
+  font-size: 17px;
+  color: @text-bright;
 }
 
-#window {
-    color: @text;
-    margin: 4px 6px;
-    padding: 2px 8px 2px 8px;
-    color: @text;
+
+#custom-appmenu:hover {
+    color: @text-bright;
     background: none;
 }
 
 /* Workspaces */
 #workspaces {
-    margin: 4px 3px;
+    margin: 4px 2px;
     padding: 0 2px;
 }
 
 #workspaces button {
-    padding: 0 9px;
-    margin: 0 3px;
+    padding: 0 8px;
+    margin: 0 2px;
     color: @text-dark;
     background: @surface;
     border-radius: 0px;
@@ -76,9 +74,8 @@ tooltip label {
 }
 
 #workspaces button.urgent {
-    color: @urgent;
     background: none;
-		/*border-bottom: 2px solid @urgent;*/
+		border-bottom: 2px solid @urgent;
 }
 
 /* Right-side modules */
@@ -92,8 +89,8 @@ tooltip label {
 #cpu,
 #memory,
 #clock {
-    padding: 0 9px;
-    margin: 4px 3px;
+    padding: 0 8px;
+    margin: 4px 2px;
     color: @text;
     background: none;
     transition: background-color 0.2s ease;
@@ -119,8 +116,8 @@ tooltip label {
 
 
 #custom-power {
-  padding: 2px 11px 2px 8px;
-  margin: 4px 6px 4px 6px;
+  padding: 2px 8px;
+  margin: 4px 8px;
   color: @text;
   background: none;
   transition: background-color 0.2s ease;
@@ -133,9 +130,9 @@ tooltip label {
 
 /* Tray */
 #tray {
-    padding: 0 6px;
+    padding: 0 4px;
 }
 
 #tray > .item {
-    padding: 0 3px;
+    padding: 0 2px;
 }

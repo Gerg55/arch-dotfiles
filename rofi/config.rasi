@@ -23,16 +23,16 @@ window {
 
 mainbox {
   orientation: vertical;
-  padding: 5px;
+  padding: 8px;
   margin: 0px;
-  spacing: 2px;
+  spacing: 4px;
   children: [ inputbar, listview];
 }
 
 inputbar {
   margin: 0px;
   orientation: horizontal;
-	spacing: 5px;
+	spacing: 4px;
 	padding: 0px;
   children: [prompt, entry]; 
   background-color: @background;
@@ -41,7 +41,7 @@ inputbar {
 prompt {
   expand: false;
   margin: 0px;
-  padding: 1px 5px;
+  padding: 2px 4px;
   border: 0px;
   border-radius: 0px;
   background-color: @accent;
@@ -52,7 +52,7 @@ prompt {
 entry {
   expand: true;
   margin: 0px;
-  padding: 2px 5px;
+  padding: 2px 4px;
   placeholder: "";
   vertical-align: 0.5;
   cursor: text;
@@ -71,10 +71,10 @@ listview {
 }
 
 element {
-  padding: 2px 5px;
+  padding: 2px 4px;
   margin: 0px;
   vertical-align: 0.5;
-  spacing: 10px;
+  spacing: 8px;
   background-color: @background;
   text-color: @foreground;
 }
